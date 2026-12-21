@@ -49,6 +49,7 @@ Cyber Law Research : Phishing and Personal Data Protection in Digital Banking
 **9. Publication**
  
   **Journal:** JITUS - Journal Information Technology for Urban Society
+  
   **Status:** 
 
 **10. Refrences**
