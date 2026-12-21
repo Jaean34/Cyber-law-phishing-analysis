@@ -75,5 +75,5 @@ The article cites 29 sources. The main ones:
   - ISO/IEC 27001:2022 and 27002:2022; NIST CSF 2.0; Budapest Convention; GDPR.
   - Prior studies by Agusthin et al. (2024), Amru et al. (2025), Hasanudin (2026), Fratama (2025), and Fitrianto et al. (2025).
 
-**Disclaimer**
+**Disclaimer -**
   This project is an academic legal analysis based on publicly available sources. It does not constitute an official audit, forensic investigation, or legal determination of individual liability.
